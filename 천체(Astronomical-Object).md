@@ -79,6 +79,8 @@
   - 항성계의 AsteroidBeltNumber 값만큼 소행성대가 생성된다.
   - 계산 과정에서 행성의 GravityRadius는 소행성대의 AsteroidBeltWidth로 대체된다.
 
+<br>
+
 ### 규칙 1. 중력장 상호 간섭 금지
 <img width="593" height="324" alt="image" src="https://github.com/user-attachments/assets/de32e205-6493-4941-8ddc-12c455bb6375" />
 
