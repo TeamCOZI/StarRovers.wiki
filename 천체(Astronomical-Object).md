@@ -13,6 +13,8 @@
 - OrbitPeriod : 천체의 공전 주기(Default : 2)
 - CapturedBody : 해당 천체가 포획할 수 있는 하위 천체의 갯수(Default : 1)
 
+<br><br>
+
 ## 천체 기능
 - 중력작용
   - 천체의 중력장 내 위치한 오브젝트는 Mass값에 비례하여 천체로 끌어당겨진다.
