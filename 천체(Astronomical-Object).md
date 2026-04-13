@@ -14,17 +14,23 @@
 <br><br>
 
 ### 항랜생 변수
-<img width="978" height="115" alt="image" src="https://github.com/user-attachments/assets/d72dfbc5-c0b0-4f97-afd1-6932825c42aa" />
+<img width="978" height="230" alt="image" src="https://github.com/user-attachments/assets/d72dfbc5-c0b0-4f97-afd1-6932825c42aa" />
 
 - 행성 관련 변수
-  - PlanetInitalOrbit : 항성 표면으로부터 첫번째 행성 중력장 표면까지의 거리(Default : 500)
-  - PlanetOrbitIncrease : 첫번째 행성 중력장 표면부터 두번째 행성 중력장 표면까지의 거리(Default : 1500)
+  - PlanetInitalOrbit : 항성 표면으로부터 첫번째 행성 중력장까지의 거리(Default : 500)
+  - PlanetOrbitIncrease : 첫번째 행성 중력장부터 두번째 행성 중력장 표면까지의 거리(Default : 1500)
   - PlanetOrbitMultiply : 두번째 행성 이후부터 PlanetOrbitIncrease 값에 곱해지는 계수(Default : 1.1)
   - PlanetNumber : 생성되는 Planet의 갯수(Default : 6)
+- 위성 관련 변수
+  - SatelliteEnable : 위성 생성 여부(Default : 1)
+  - SatelliteInitalOrbit : 행성 표면으로부터 첫번째 위성 중력장까지의 거리(Default : 50)
+  - SatelliteOrbitIncrese : 첫번째 위성 중력장부터 두번째 위성 중력장까지의 거리(Default : 25)
+  - SatelliteOrbitMultiply : 두번째 행성 이후부터 SatelliteOrbitIncrese 값에 곱해지는 계수(Defualt : 1.1)
 - 항성 관련 변수
   - StarGravityRadiusDetermine : 마지막 행성 중력장 표면으로부터 항성 중력장까지의 거리(Default : 1000)
-- 기타 변수
+- 소행성대 변수
   - AsteroidBeltEnable : 소행성대 생성 여부(Default : 1)
+  - AsteroidBeltWidth : 소행성대의 너비(Default : 100)
 
 <br>
 
