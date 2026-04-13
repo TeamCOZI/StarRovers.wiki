@@ -1,14 +1,36 @@
-# 개요
+## 개요
 <img width="426" height="200" alt="image" src="https://github.com/user-attachments/assets/0ec046f6-9a70-4c67-a56c-e82282418597" />
 
 천체는 항성계 내에서 랜덤 생성되는 모든 오브젝트를 의미한다.
 
-<br><br><br>
+<br><br>
 
-# 항성계(Star System)
+## 천체 변수
+- Scale : 천체의 반지름(Default : 100)
+- Mass : 천체의 중력(Default : 100)
+- GravityRadius : 천체의 중력장의 반지름, 항랜성에 기반하여 결정된다.
+- RotationPeriod : 천체의 자전 주기(Default : 1)
+- OrbitPeriod : 천체의 공전 주기(Default : 2)
+- CapturedBody : 해당 천체가 포획할 수 있는 하위 천체의 갯수(Default : 1)
+
+## 천체 기능
+- 중력작용
+  - 천체의 중력장 내 위치한 오브젝트는 Mass값에 비례하여 천체로 끌어당겨진다.
+  - Mass값이 클 수록 더 강하게 끌어당긴다.
+  - Mass값은 Scale값과 무관하다.
+- 공전
+  - OrbitPeriod의 값이 해당 천체의 공전 주기가 된다.
+  - OrbitPeriod마다 1번씩 공전한다.
+  - ex) OrbitPeriod가 3일 경우 3주기마다 1번 공전한다.
+- 자전
+  - RotationPeriod의 값이 해당 천체의 자전 주기가 된다.
+  - RotationPeriod마다 1번씩 자전한다.
+  - ex) RotationPeriod가 2일 경우 2주기마다 1번 자전한다.
+
+## 항성계(Star System)
 항성계는 하나의 런(Run)의 Scene이 되는 공간이다.
 
-<br><br><br>
+<br><br>
 
 ## 항성계 랜덤 생성 시스템(Star System Random Generator)
 항성계 랜덤 생성 시스템(이하 항랜생)은 항성계 내 모든 천체를 랜덤하게 생성하는 시스템이다.
