@@ -31,11 +31,11 @@
 ### 항랜생 기능
 - Scene의 중앙에 항성을 생성한다.
 - Planet 1의 환경 부여 알고리즘에 따라 Planet 1의 환경 속성을 정한다.
-- PlanetInitalOrbit과 PlanetGravityRadius를 더한 거리에 Planet 1을 생성한다.
+- PlanetInitalOrbit과 Planet 1의 GravityRadius를 더한 거리에 Planet 1을 생성한다.
 - Planet 2의 환경 부여 알고리즘에 따라 Planet 2의 환경 속성을 정한다.
-- Planet 1의 PlanetGravityRadius, PlanetOrbitIncrease, Planet 2의 PlanetGravityRadius를 더한 거리에 Planet 2를 생성한다.
+- Planet 1의 위치로부터 Planet 1의 GravityRadius, PlanetOrbitIncrease, Planet 2의 PlanetGravityRadius를 더한 거리에 Planet 2를 생성한다.
 - Planet 3의 환경 부여 알고리즘에 따라 Planet 3의 환경 속성을 정한다.
-- Planet 2의 PlanetGravityRadius, PlanetOrbitIncrease * PlanetOrbitMultiply, Planet 3의 PlanetGravityRadius를 더한 거리에 Planet 3를 생성한다.
+- Planet 2의 위치로부터 Planet 2의 GravityRadius, PlanetOrbitIncrease * PlanetOrbitMultiply, Planet 3의 PlanetGravityRadius를 더한 거리에 Planet 3를 생성한다.
 - Planet 4 이후부터는 이 과정을 PlanetNumber 값이 충족될 때까지 반복하여 생성한다.
 - 마지막 행성이 생성된 이후, 해당 행성의 GravityRadius + StarGravityRadiusDetermine만큼의 값을 StarGravityRadius로 정한다.
 
