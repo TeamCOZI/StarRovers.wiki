@@ -14,7 +14,7 @@
 <br><br>
 
 ### 항랜생 변수
-<img width="1057" height="131" alt="image" src="https://github.com/user-attachments/assets/16fbc749-29d8-4a23-bc75-5ee2aea866fa" />
+<img width="1957" height="231" alt="image" src="https://github.com/user-attachments/assets/d72dfbc5-c0b0-4f97-afd1-6932825c42aa" />
 
 - 행성 관련 변수
   - PlanetInitalOrbit : 항성 표면으로부터 첫번째 행성 중력장 표면까지의 거리(Default : 500)
