@@ -34,6 +34,15 @@
 - 행성의 OceanEnable 변수가 1일 경우 액체가 찰 수 있음.
 - 내륙 지형 생성 가능(액체가 없을 시에만)
 
+<br>
+
+### 극지
+<img width="626" height="597" alt="image" src="https://github.com/user-attachments/assets/4a4bfeb7-ad47-4555-a831-016d1be6e8fc" />
+
+- 행성의 양 극점에 위치한 지형
+- 행성의 PlanetLevel이 3 이상인 경우에만 생성
+- 내륙 지형 중 평야만 생성됨
+
 <br><br>
 
 ## 내륙 지형
