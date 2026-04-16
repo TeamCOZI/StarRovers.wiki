@@ -6,8 +6,39 @@
 <br><br>
 
 ## 지반 지형
-지반 지형은 평원, 산처럼 지반과 관련된 지형이다.<br>
-지형 간 고저차가 존재하며 다른 지형과 연계될 수 있다.
+지반 지형은 대륙, 섬, 반도처럼 지반의 형태와 관련된 지형이다.
+
+<br>
+
+### 대륙
+<img width="626" height="597" alt="image" src="https://github.com/user-attachments/assets/e70492dc-ad4e-446a-b4c3-3e557c2e8f71" />
+
+- 다른 지형보다 평균 고도가 높은 구간의 지반 지형
+- 내륙 지형 생성 가능
+
+<br>
+
+### 섬
+<img width="626" height="597" alt="image" src="https://github.com/user-attachments/assets/ca42fd28-6f23-45dd-bae5-60208ec6c06e" />
+
+- 대륙의 변종 지형
+- 대륙에 비해 크기가 매우 작음
+- 내륙 지형 생성 가능
+
+<br>
+
+### 바다
+<img width="626" height="597" alt="image" src="https://github.com/user-attachments/assets/e70492dc-ad4e-446a-b4c3-3e557c2e8f71" />
+
+- 다른 지형보다 평균 고도가 낮은 구간의 지반 지형
+- 행성의 OceanEnable 변수가 1일 경우 액체가 찰 수 있음.
+- 내륙 지형 생성 가능(액체가 없을 시에만)
+
+<br><br>
+
+## 내륙 지형
+내륙 지형은 평원, 산처럼 지반 지형 위에 생성 수 있는 지형이다.<br>
+지형 간 고저차가 존재하며 다른 내륙 지형들과 연계될 수 있다.
 
 <br>
 
@@ -20,7 +51,7 @@
 
 <br>
 
-산(Mountain)
+### 산(Mountain)
 
 <img width="531" height="521" alt="image" src="https://github.com/user-attachments/assets/f5a49a1f-6c23-468b-b9fe-4249f02b4eac" />
 
@@ -29,7 +60,7 @@
 
 <br>
 
-고산(Alpine)
+### 고산(Alpine)
 
 <img width="531" height="521" alt="image" src="https://github.com/user-attachments/assets/619ed24c-baf9-4dd2-8113-d48e8455effc" />
 
@@ -41,7 +72,7 @@
 
 <br>
 
-화산(Volcano)
+### 화산(Volcano)
 
 <img width="531" height="521" alt="image" src="https://github.com/user-attachments/assets/b78b95d1-ea5d-448d-959d-23ccc119b41b" />
 
@@ -55,7 +86,7 @@
 
 <br>
 
-산맥(Mountain Range)
+### 산맥(Mountain Range)
 
 <img width="651" height="557" alt="image" src="https://github.com/user-attachments/assets/ba1bc610-965d-4752-bbd0-dea2cd15106d" />
 
@@ -65,7 +96,7 @@
 
 <br>
 
-분지(Valley)
+### 분지(Valley)
 
 <img width="585" height="565" alt="image" src="https://github.com/user-attachments/assets/d898dc25-9267-4691-9ee0-429d9bfdafae" />
 
@@ -77,7 +108,7 @@
 
 <br>
 
-절벽(Cliff)
+### 절벽(Cliff)
 
 <img width="522" height="433" alt="image" src="https://github.com/user-attachments/assets/c8af02c5-f143-4d06-b119-d2eb4d4c74a7" />
 
@@ -86,7 +117,7 @@
 
 <br>
 
-협곡(Canyon)
+### 협곡(Canyon)
 
 <img width="551" height="432" alt="image" src="https://github.com/user-attachments/assets/307ac4c2-5447-4a24-a754-a14967bff9ce" />
 
@@ -95,5 +126,42 @@
 - 내부에 액체가 존재할 수 있음
 - 설비 건설 불가
 
-### 액체 관련
-### 생명체 관련
+<br>
+
+### 호수
+<img width="623" height="461" alt="image" src="https://github.com/user-attachments/assets/42b063d4-eaba-4ecc-862e-f97c8450101f" />
+
+- 액체가 모여있는 지형
+- 설비 건설 제한(액체를 활용하는 일부 설비만 건설 가능)
+
+<br>
+
+### 내해
+<img width="623" height="461" alt="image" src="https://github.com/user-attachments/assets/c12c28dc-b849-48aa-9fca-8fbf163ce22d" />
+
+- 호수의 변종 지형
+- 호수보다 크고 깊음
+- 설비 건설 제한(액체를 활용하는 일부 설비만 건설 가능)
+
+<br>
+
+### 강
+<img width="498" height="355" alt="image" src="https://github.com/user-attachments/assets/90ae55ce-08bb-448c-8570-6f39ea8a05c9" />
+
+- 액체가 한 방향으로 길게 뻗은 지형
+- 협곡과의 차이점
+  - 협곡보다 깊이가 얕음
+  - 내부에 액체가 차있음
+- 강은 갈라질 수 있음
+  - 강이 갈라질 때는 기존 크기보다 작아짐
+  - 강은 바다를 만날 때 더 많이 갈라짐
+- 설비 건설 제한(액체를 활용하는 일부 설비만 건설 가능)
+
+<br>
+
+### 폭포
+<img width="498" height="355" alt="image" src="https://github.com/user-attachments/assets/15698c70-a084-43df-b1ff-2353c063e133" />
+
+- 강의 변종 지형
+- 강이 단차가 존재하는 지형(절벽 등)을 만났을 때 생성
+- 설비 건설 제한(액체를 활용하는 일부 설비만 건설 가능)
