@@ -30,6 +30,7 @@
 <img width="626" height="597" alt="image" src="https://github.com/user-attachments/assets/e70492dc-ad4e-446a-b4c3-3e557c2e8f71" />
 
 - 다른 지형보다 평균 고도가 낮은 구간의 지반 지형
+- 액체의 종류별로 각기 다른 자원을 채취할 수 있음
 - 행성의 OceanEnable 변수가 1일 경우 액체가 찰 수 있음.
 - 내륙 지형 생성 가능(액체가 없을 시에만)
 
@@ -140,6 +141,7 @@
 <img width="623" height="461" alt="image" src="https://github.com/user-attachments/assets/42b063d4-eaba-4ecc-862e-f97c8450101f" />
 
 - 액체가 모여있는 지형
+- 액체의 종류별로 각기 다른 자원을 채취할 수 있음
 - 설비 건설 제한(액체를 활용하는 일부 설비만 건설 가능)
 
 <br>
@@ -149,6 +151,7 @@
 
 - 호수의 변종 지형
 - 호수보다 크고 깊음
+- 액체의 종류별로 각기 다른 자원을 채취할 수 있음
 - 설비 건설 제한(액체를 활용하는 일부 설비만 건설 가능)
 
 <br>
@@ -157,6 +160,7 @@
 <img width="498" height="355" alt="image" src="https://github.com/user-attachments/assets/90ae55ce-08bb-448c-8570-6f39ea8a05c9" />
 
 - 액체가 한 방향으로 길게 뻗은 지형
+- 액체의 종류별로 각기 다른 자원을 채취할 수 있음
 - 협곡과의 차이점
   - 협곡보다 깊이가 얕음
   - 내부에 액체가 차있음
