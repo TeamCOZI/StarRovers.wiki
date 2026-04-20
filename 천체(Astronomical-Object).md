@@ -3,7 +3,7 @@
 
 천체는 항성계 내에서 랜덤 생성되는 모든 오브젝트를 의미한다.
 
-|항성|[행성](https://github.com/TeamCOZI/StarRovers/wiki/%EC%B2%9C%EC%B2%B4_%ED%96%89%EC%84%B1(Planet))|위성|기타|
+|[항성](https://github.com/TeamCOZI/StarRovers/wiki/%EC%B2%9C%EC%B2%B4_%ED%95%AD%EC%84%B1(Star))|[행성](https://github.com/TeamCOZI/StarRovers/wiki/%EC%B2%9C%EC%B2%B4_%ED%96%89%EC%84%B1(Planet))|위성|기타|
 |:---:|:---:|:---:|:---:|
 
 <br>
