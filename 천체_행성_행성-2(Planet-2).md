@@ -131,11 +131,11 @@ PlanetLevel이 2인 행성에서 생성될 수 있는 환경 속성에 대한 �
   - PlanetBiomColor : 251, 226, 213
   - OceanEnable : 0
   - GravityLevel : 3
-  - HeatLevel : 4
-  - ATMLevel : 4
+  - HeatLevel : 2 ~ 4
+  - ATMLevel : 2
   - GeothermalLevel : 1
-  - WindSpeedLevel : 5
-  - SolarLightLevel : 2
+  - WindSpeedLevel : 2
+  - SolarLightLevel : 4
 
 - 자원 분포 변수
   - OceanResource : none
