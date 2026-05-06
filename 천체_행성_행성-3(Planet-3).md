@@ -8,37 +8,6 @@ PlanetLevel이 3인 행성에서 생성될 수 있는 환경 속성에 대한 �
 ## 온난(Temperate)
 적절한 온도와 초목이 우거진 행성
 
-- 천체 변수
-  - Scale : 200
-  - Mass : 450
-  - GravityRadius : 천체의 중력장의 반지름, 항랜성에 기반하여 결정된다.
-  - RotationPeriod : 1
-  - OrbitPeriod : 3
-  - CapturedBody : 1
-
-- 행성 환경 속성 변수
-  - PlanetLevel : 3
-  - PlanetBiom : Temperate
-  - PlanetBiomColor : 218, 242, 208
-  - OceanEnable : 1
-  - GravityLevel : 3
-  - HeatLevel : 3
-  - ATMLevel : 3
-  - GeothermalLevel : 3
-  - WindSpeedLevel : 3
-  - SolarLightLevel : 3
-
-- 자원 분포 변수
-  - OceanResource : Aquid
-  - Territe_C : 3
-  - Territe_L : 0
-  - Territe_G : 0
-  - Aquid_C : 0
-  - Aquid_L : 4
-  - Aquid_G : 0
-  - Nitain_C : 0
-  - Nitain_L : 1
-  - Nitain_G : 2
 
 <br><br>
 
