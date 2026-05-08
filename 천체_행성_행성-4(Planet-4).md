@@ -1,7 +1,7 @@
 ## 행성 4
 PlanetLevel이 4인 행성에서 생성될 수 있는 환경 속성에 대한 일람.
 
-<img width="617" height="488" alt="image" src="https://github.com/user-attachments/assets/71a9d139-8082-4e7b-970a-4fda91bb017c" />
+<img width="611" height="470" alt="image" src="https://github.com/user-attachments/assets/14c39b5d-5f57-4e98-8fe7-a903fd73a0a7" />
 
 <br><br>
 
