@@ -1,7 +1,7 @@
 ## 행성 5
 PlanetLevel이 5 이상인 행성에서 생성될 수 있는 환경 속성에 대한 일람.
 
-<img width="304" height="488" alt="image" src="https://github.com/user-attachments/assets/0e6a6542-dc63-4292-8240-e9b5990db670" />
+<img width="307" height="470" alt="image" src="https://github.com/user-attachments/assets/e5df7f00-4166-4416-a119-ee6fbec1a76f" />
 
 <br><br>
 
