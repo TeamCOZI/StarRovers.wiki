@@ -1,7 +1,7 @@
 ## 행성 2
 PlanetLevel이 2인 행성에서 생성될 수 있는 환경 속성에 대한 일람.
 
-<img width="616" height="488" alt="image" src="https://github.com/user-attachments/assets/71bd603f-56b3-4f15-bc17-f84aa016e979" />
+<img width="616" height="470" alt="image" src="https://github.com/user-attachments/assets/7291281d-8052-4f95-84b1-303d63d82b43" />
 
 <br><br>
 
