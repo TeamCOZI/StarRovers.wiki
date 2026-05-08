@@ -8,7 +8,6 @@ PlanetLevel이 3인 행성에서 생성될 수 있는 환경 속성에 대한 �
 ## 온난(Temperate)
 적절한 온도와 초목이 우거진 행성<br>
 
-
 <br><br>
 
 ## 열대우림(Rainforest)
