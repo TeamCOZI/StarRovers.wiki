@@ -1,7 +1,7 @@
 ## 행성 3
 PlanetLevel이 3인 행성에서 생성될 수 있는 환경 속성에 대한 일람.
 
-<img width="822" height="488" alt="image" src="https://github.com/user-attachments/assets/ad69048f-a654-4948-a083-003619249094" />
+<img width="820" height="470" alt="image" src="https://github.com/user-attachments/assets/4614a529-d265-41e7-9ac7-3160c8d1440a" />
 
 <br><br>
 
